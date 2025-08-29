@@ -1,0 +1,15 @@
+{
+    "name": "Nwankpele Damilola",
+    "age": 532,
+    "status": false,
+    "address": {
+        "no": 2,
+        "name": "khkh",
+        "street": "Funsho Williams",
+        "city": "Yaba",
+        "state": "Lagos",
+        "country": "Nigeria"
+    },
+    "books": ["Lord of the Rings", "The Hobbit", "Song of Ice and Fire"],
+    "last": null
+}
